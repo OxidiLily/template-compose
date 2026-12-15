@@ -14,9 +14,9 @@ services:
       - AGENTDVR_WEBUI_PORT=8090
       - AGENTDVR_IP_RANGE=100.64.0.0/10
     volumes:
-      - /DATA/AppData/agentdvr-config:/AgentDVR/Media/XML/
-      - /DATA/AppData/agentdvr-commands:/AgentDVR/Commands/
-      - /DATA/Media/Video/cctv/agentdvr-media:/AgentDVR/Media/WebServerRoot/Media/   # ← ke folder Jellyfin
+      - E:/Docker/agentdvr-config:/AgentDVR/Media/XML/
+      - E:/Docker/agentdvr-commands:/AgentDVR/Commands/
+      - D:/Media/Video/cctv/agentdvr-media:/AgentDVR/Media/WebServerRoot/Media/   # ← ke folder Jellyfin
 
 volumes:
   agentdvr-config: {}
